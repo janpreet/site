@@ -1,0 +1,162 @@
+/**
+ * Gurdwara yatra map and list (/gurdwara-yatra-2026)
+ */
+.yatra-patna { --pin: var(--tag-hue-0); }
+.yatra-delhi { --pin: var(--tag-hue-2); }
+.yatra-amritsar { --pin: var(--tag-hue-4); }
+
+.yatra-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--pin);
+  color: var(--bg);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.yatra-pin {
+  border: 2px solid var(--bg);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.yatra-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+
+  &[hidden] { display: none; }
+
+  button {
+    min-height: 40px;
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--bg-surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+
+    &:hover { border-color: var(--accent); }
+
+    &[aria-pressed="true"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--bg);
+    }
+  }
+}
+
+.yatra-map {
+  height: 460px;
+  margin-bottom: 32px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  // Keeps Leaflet's internal z-indexes below the sidebar and search overlay
+  isolation: isolate;
+
+  @include media-query($on-palm) { height: 380px; }
+
+  &.leaflet-container {
+    background-color: var(--bg-surface);
+    font-family: $base-font-family;
+  }
+
+  // Leaflet sets display: block on markers
+  .yatra-pin { display: flex; }
+
+  .leaflet-popup-content {
+    font-size: 14px;
+    line-height: 1.5;
+
+    p { margin: 4px 0 0; }
+  }
+
+  .leaflet-popup-content-wrapper,
+  .leaflet-popup-tip,
+  .leaflet-tooltip {
+    background-color: var(--bg);
+    color: var(--text);
+  }
+
+  .leaflet-bar a,
+  &.leaflet-container .leaflet-control-attribution {
+    background-color: var(--bg);
+    border-color: var(--border);
+    color: var(--text);
+  }
+
+  .leaflet-control-attribution a { color: var(--accent); }
+
+  .leaflet-tooltip {
+    border-color: var(--border);
+    font-weight: 600;
+
+    &::before { display: none; }
+  }
+}
+
+[data-theme="dark"] .yatra-map .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85) sepia(0.2);
+}
+
+.post-content .yatra-list {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+
+  > li {
+    display: flex;
+    gap: 14px;
+    margin: 0;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+    scroll-margin-top: 80px;
+  }
+
+  h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  p { margin: 0 0 6px; }
+
+  .yatra-photo {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 420px;
+    margin: 8px 0 10px;
+  }
+
+  .yatra-yaad { font-style: italic; }
+
+  .yatra-links {
+    display: flex;
+    gap: 18px;
+    margin: 0;
+    font-size: 14px;
+
+    button {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--accent);
+      font: inherit;
+      cursor: pointer;
+
+      &:hover { color: var(--text); text-decoration: underline; }
+      &[hidden] { display: none; }
+    }
+  }
+}

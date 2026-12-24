@@ -1,0 +1,32 @@
+<div class="yatra">
+<div class="yatra-controls" role="group" aria-label="Zoom the map to a city" hidden>
+<button type="button" data-city="all" aria-pressed="true">All</button>
+{%- for group in site.data.yatra_2026 %}
+<button type="button" data-city="{{ group.id }}" aria-pressed="false">{{ group.city | escape }}</button>
+{%- endfor %}
+</div>
+<div id="yatra-map" class="yatra-map" role="region" aria-label="Map of the gurdwaras we visited" hidden></div>
+{%- assign n = 0 %}
+{%- for group in site.data.yatra_2026 %}
+<h2 id="{{ group.id }}">{{ group.city | escape }}</h2>
+<ol class="yatra-list" start="{{ n | plus: 1 }}">
+{%- for stop in group.stops %}
+{%- assign n = n | plus: 1 %}
+<li id="stop-{{ n }}">
+<span class="yatra-num yatra-{{ group.id }}" aria-hidden="true">{{ n }}</span>
+<div>
+<h3>{{ stop.name | escape }}</h3>
+<p>{{ stop.note | escape }}</p>
+{%- if stop.photo %}
+<img class="yatra-photo" src="{{ '/assets/2026-12-24-gurdwara-yatra/' | append: stop.photo | relative_url }}" alt="{{ stop.photo_alt | escape }}" width="{{ stop.photo_size[0] }}" height="{{ stop.photo_size[1] }}" loading="lazy">
+{%- endif %}
+{%- if stop.yaad %}
+<p class="yatra-yaad">{{ stop.yaad | escape }}</p>
+{%- endif %}
+<p class="yatra-links"><button type="button" data-stop="{{ n }}" hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query={{ stop.lat }},{{ stop.lng }}" rel="noopener">Google Maps</a></p>
+</div>
+</li>
+{%- endfor %}
+</ol>
+{%- endfor %}
+</div>

@@ -1,0 +1,157 @@
+# Gurdwaras visited in December 2026. Drives the /gurdwara-yatra-2026 post (map pins and list).
+# To add a personal memory under any stop, add a line:   yaad: "your words here"
+- city: Patna Sahib
+  id: patna
+  stops:
+    - name: Takht Sri Harmandir Ji, Patna Sahib
+      photo: patna-sahib.jpg
+      photo_size: [480, 226]
+      photo_alt: "Golden archway of Takht Sri Harmandir Ji, Patna Sahib"
+      lat: 25.59605
+      lng: 85.22996
+      note: "One of the five Takhts, at the birthplace of Guru Gobind Singh Ji. The house belonged to Salis Rai, a follower of Guru Nanak Dev Ji, who turned it into a dharamsala."
+    - name: Gurdwara Bal Leela Maini Sangat
+      photo: bal-leela.jpg
+      photo_size: [556, 755]
+      photo_alt: "Itihas board outside Gurdwara Bal Leela Maini Sangat, in the evening"
+      lat: 25.59293
+      lng: 85.22952
+      note: "The house of Raja Fateh Chand Maini, a short walk from the Takht, where the young Gobind Rai came to play."
+    - name: Gurdwara Handi Sahib, Danapur
+      lat: 25.64337
+      lng: 85.05697
+      note: "A halt on the young Gobind Rai's journey from Patna to Punjab. An elderly woman, Jamani Mai, served the travellers a handi of khichdi, and the gurdwara takes its name from it."
+    - name: Gurdwara Guru ka Bagh
+      photo: guru-ka-bagh.jpg
+      photo_size: [772, 768]
+      photo_alt: "White and blue entrance tower of Gurdwara Guru ka Bagh, with palms behind it"
+      lat: 25.57621
+      lng: 85.24804
+      note: "The garden where Guru Tegh Bahadur Ji first stopped on returning to Patna, and where the sangat came out with the young Gobind Rai to meet him."
+    - name: Gurdwara Kangan Ghat
+      photo: kangan-ghat.jpg
+      photo_size: [768, 476]
+      photo_alt: "White domes of Gurdwara Kangan Ghat at dusk"
+      lat: 25.59871
+      lng: 85.23093
+      note: "The Ganga ghat where Gobind Rai played as a child. By tradition he threw his gold kangan into the river here. Also called Gobind Ghat."
+    - name: Gurdwara Gai Ghat
+      photo: gai-ghat.jpg
+      photo_size: [768, 1024]
+      photo_alt: "Tree in the marble courtyard of Gurdwara Gai Ghat, with a marker stone at its foot"
+      lat: 25.61075
+      lng: 85.20205
+      note: "Once the home of Bhagat Jaitamal, who became a follower of Guru Nanak Dev Ji. Guru Tegh Bahadur Ji and his family stayed here in 1666. Also called Pahila Bara."
+    - name: Gurdwara Sheetal Kund, Rajgir
+      photo: sheetal-kund.jpg
+      photo_size: [268, 360]
+      photo_alt: "The glass-covered kund and its stepped edge at Gurdwara Sheetal Kund, Rajgir"
+      lat: 25.01241
+      lng: 85.42033
+      apart: true # about 65 km away, so left out when zooming to Patna
+      note: "A cold spring in a town known for its hot ones. By tradition it has run cold since Guru Nanak Dev Ji's visit. In Rajgir, Nalanda district, well outside Patna."
+- city: Delhi
+  id: delhi
+  stops:
+    - name: Gurdwara Bangla Sahib
+      photo: bangla-sahib.jpg
+      photo_size: [1024, 503]
+      photo_alt: "Golden domes and white marble front of Gurdwara Bangla Sahib"
+      lat: 28.62587
+      lng: 77.20895
+      note: "Raja Jai Singh's bungalow, where Guru Har Krishan Ji stayed in 1664."
+    - name: Gurdwara Sis Ganj Sahib
+      photo: sis-ganj.jpg
+      photo_size: [768, 353]
+      photo_alt: "Gilded ceiling and chandelier inside Gurdwara Sis Ganj Sahib"
+      lat: 28.65599
+      lng: 77.23256
+      note: "Chandni Chowk, where Guru Tegh Bahadur Ji gave his sis in 1675."
+    - name: Gurdwara Rakab Ganj Sahib
+      photo: rakab-ganj.jpg
+      photo_size: [615, 614]
+      photo_alt: "Marble pavilion at Gurdwara Rakab Ganj Sahib"
+      lat: 28.61832
+      lng: 77.20482
+      note: "Where Lakhi Shah Vanjara set fire to his own house to cremate the body of Guru Tegh Bahadur Ji."
+    - name: Gurdwara Moti Bagh Sahib
+      photo: moti-bagh.jpg
+      photo_size: [768, 614]
+      photo_alt: "White marble domes and walls of Gurdwara Moti Bagh Sahib"
+      lat: 28.58599
+      lng: 77.17130
+      note: "Where Guru Gobind Singh Ji camped on coming to Delhi in 1707. By tradition he announced himself with an arrow shot to the Red Fort."
+    - name: Gurdwara Bala Sahib
+      photo: bala-sahib.jpg
+      photo_size: [1024, 768]
+      photo_alt: "White domes and Nishan Sahib of Gurdwara Bala Sahib"
+      lat: 28.58051
+      lng: 77.26140
+      note: "Where Guru Har Krishan Ji was cremated, and later Mata Sundri Ji and Mata Sahib Kaur Ji."
+    - name: Gurdwara Damdama Sahib, Delhi
+      photo: damdama-sahib.jpg
+      photo_size: [1024, 519]
+      photo_alt: "Itihas boards in Punjabi, Hindi and English at Gurdwara Damdama Sahib"
+      lat: 28.59476
+      lng: 77.25260
+      note: "Near Humayun's Tomb, where Guru Gobind Singh Ji met Prince Muazzam, later Emperor Bahadur Shah, in 1707."
+    - name: Gurdwara Mata Sundri Ji
+      photo: mata-sundri.jpg
+      photo_size: [555, 638]
+      photo_alt: "Framed copy of a hukamnama Mata Sundri Ji sent to the sangat of Patna in 1722"
+      lat: 28.63442
+      lng: 77.23396
+      note: "The haveli where Mata Sundri Ji lived, and from where she guided the Panth for some forty years after Guru Gobind Singh Ji."
+    - name: Gurdwara Nanaksar, Rajinder Nagar
+      photo: nanaksar.jpg
+      photo_size: [768, 544]
+      photo_alt: "Domed gateway of Gurdwara Nanaksar, Rajinder Nagar"
+      lat: 28.63564
+      lng: 77.18730
+      note: "A gurdwara of the Nanaksar tradition begun by Baba Nand Singh Ji of Kaleran."
+    - name: Gurdwara Majnu ka Tilla
+      photo: majnu-ka-tilla.jpg
+      photo_size: [768, 460]
+      photo_alt: "Golden palki sahib with flowers inside Gurdwara Majnu ka Tilla"
+      lat: 28.69619
+      lng: 77.22801
+      note: "The hillock of Abdulla, called Majnu, who ferried people over the Yamuna for free. Guru Nanak Dev Ji met him here in 1505, and Guru Hargobind Ji later stayed here too."
+    - name: Gurdwara Nanak Piao
+      photo: nanak-piao.jpg
+      photo_size: [768, 343]
+      photo_alt: "Golden domes and Nishan Sahib of Gurdwara Nanak Piao under a cloudy sky"
+      lat: 28.69185
+      lng: 77.19208
+      note: "The garden where Guru Nanak Dev Ji stayed in 1505 and served water to travellers. His well is still kept."
+- city: Amritsar
+  id: amritsar
+  stops:
+    - name: Sri Harmandir Sahib
+      photo: harmandir-sahib.jpg
+      photo_size: [1024, 768]
+      photo_alt: "Sri Harmandir Sahib lit up at night, reflected in the sarovar"
+      lat: 31.61998
+      lng: 74.87648
+      note: "Darbar Sahib, built by Guru Arjan Dev Ji in the middle of the sarovar. The Adi Granth was first installed here in 1604."
+    - name: Sri Akal Takht Sahib
+      photo: akal-takht.jpg
+      photo_size: [480, 191]
+      photo_alt: "Sri Akal Takht Sahib with its golden dome, at right, across the sarovar from Sri Harmandir Sahib"
+      lat: 31.62063
+      lng: 74.87542
+      note: "Founded by Guru Hargobind Ji in 1606, facing Harmandir Sahib: miri and piri side by side."
+    - name: Gurdwara Shaheed Ganj Baba Deep Singh Ji
+      lat: 31.61309
+      lng: 74.88053
+      note: "Near Chatiwind Gate, in memory of Baba Deep Singh Ji, shaheed in 1757 on his way to free Harmandir Sahib."
+    - name: Gurdwara Baba Atal Rai Sahib Ji
+      photo: baba-atal.jpg
+      photo_size: [768, 839]
+      photo_alt: "Itihas boards at Gurdwara Baba Atal Rai Sahib Ji, at night"
+      lat: 31.61731
+      lng: 74.87718
+      note: "Nine storeys for the nine years of Baba Atal Rai Ji, son of Guru Hargobind Ji."
+    - name: Gurdwara Thara Sahib
+      lat: 31.62098
+      lng: 74.87563
+      note: "Just north of the Akal Takht. Guru Tegh Bahadur Ji sat here in 1664 when the doors of Harmandir Sahib were closed to him."
