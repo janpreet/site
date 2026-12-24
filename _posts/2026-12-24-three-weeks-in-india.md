@@ -51,4 +51,6 @@ Most of the sightseeing was in the last week.
 
 ### In between
 
-Metro rides, autos, park swings, time with family, and a lot of food.
+One afternoon we went to Noida to meet friends, and passed a gorilla on the way back. The rest was metro rides, autos, park swings, time with family, and a lot of food.
+
+![Someone in a gorilla suit, mouth wide open, standing by the road next to a helmeted motorcyclist](/assets/2026-12-24-india-trip/noida-gorilla.jpg){:width="420"}
