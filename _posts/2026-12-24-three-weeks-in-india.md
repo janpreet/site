@@ -14,7 +14,7 @@ The gurdwaras have [their own post, with a map](/gurdwara-yatra-2026). This one 
 
 ### Trains, then planets
 
-One morning went to the National Rail Museum: shelves of model engines, a wall of builders' plates from around the world, and a ride on the joy train. From there we went to the planetarium for the Hindi show, and to Rakab Ganj Sahib for langar.
+One morning went to the National Rail Museum: shelves of model engines, a wall of builders' plates from around the world, and a ride on the joy train. From there we went to the planetarium for the Hindi show.
 
 ![Three model steam engines on lit glass shelves at the National Rail Museum](/assets/2026-12-24-india-trip/rail-museum.jpg){:width="420"}
 
@@ -37,6 +37,7 @@ Most of the sightseeing was in the last week.
 - **The zoo and Purana Qila**, on the same day, since they are next to each other. We walked in through the big gate and took a boat out on the lake below the walls.
 - **Hauz Khas**, for the ruins of the madrasa above the water, the ceiling inside the tomb, and the monkeys.
 - **Agrasen ki Baoli**, the stepwell in the middle of the city, after Bangla Sahib on our last Sunday.
+- **The 108-foot Hanuman** in Karol Bagh, seen from the car on the way past.
 
 ![The stone gateway of Purana Qila between two round bastions](/assets/2026-12-24-india-trip/purana-qila.jpg)
 
@@ -46,6 +47,8 @@ Most of the sightseeing was in the last week.
 
 ![Agrasen ki Baoli, a long stone stepwell with arches along both walls](/assets/2026-12-24-india-trip/baoli.jpg)
 
+![The giant red Hanuman statue in Karol Bagh, hands at his chest, against a clear sky](/assets/2026-12-24-india-trip/hanuman.jpg){:width="420"}
+
 ### In between
 
-Metro rides, autos, park swings, time with family, and a lot of langar.
+Metro rides, autos, park swings, time with family, and a lot of food.
