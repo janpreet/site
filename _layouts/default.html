@@ -89,9 +89,15 @@
       // Scroll-to-top button
       var btn = document.getElementById('scroll-top');
       var THRESHOLD = 300;
-      window.addEventListener('scroll', function() {
+      var footer = document.querySelector('.site-footer');
+      function placeTopButton() {
         btn.classList.toggle('visible', window.scrollY > THRESHOLD);
-      }, { passive: true });
+        // Ride above the footer so the button never covers its links
+        var lift = footer ? Math.max(0, window.innerHeight - footer.getBoundingClientRect().top) : 0;
+        btn.style.setProperty('--footer-lift', lift + 'px');
+      }
+      window.addEventListener('scroll', placeTopButton, { passive: true });
+      window.addEventListener('resize', placeTopButton);
       btn.addEventListener('click', function() {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
