@@ -3,11 +3,12 @@ layout: post
 title: "22 Gurdwaras, December 2026"
 date:   2026-12-24 09:47:36 -0500
 categories: travel
-tags: [sikh, gurdwara, travel, history]
+tags: [sikh, gurdwara, travel, history, ai]
 description: "A map of the 22 gurdwaras we visited in Patna, Delhi and Amritsar in December 2026, with a line of history for each."
 comments: false
 permalink: /gurdwara-yatra-2026
 yatra_map: true
+ai_assisted: true
 ---
 
 In December 2026 we had darshan at 22 gurdwaras in and around Patna Sahib, Delhi and Amritsar. This is the record of where we went, with a line of history for each place.

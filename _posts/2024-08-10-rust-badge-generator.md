@@ -3,10 +3,11 @@ layout: post
 title:  "A GHCR Badge Generator in Rust"
 date:   2024-08-10 20:15:29 -0500
 categories: tech
-tags: [rust, open-source, devops]
+tags: [rust, open-source, devops, ai]
 description: "A small Rust tool that makes pull-count badges for Docker images on GitHub Container Registry, written at night to learn the language."
 comments: false
 permalink: /rust-badge-generator
+ai_assisted: true
 ---
 
 I wanted pull-count badges for my Docker images on GitHub Container Registry (GHCR), so I made a small generator for them. [The code is here](https://github.com/janpreet/rust-badge-generator){:target="_blank" rel="noopener"}.

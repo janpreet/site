@@ -3,7 +3,7 @@ layout: recipe
 title: "Moist Eggless Zucchini Bread"
 date: 2026-07-14
 categories: cooking
-tags: [recipes, baking, eggless, vegetarian]
+tags: [recipes, baking, eggless, vegetarian, ai]
 description: "A one-loaf eggless zucchini bread. No eggs, no fuss, and the zucchini keeps it moist for days."
 recipe:
   servings: 1
@@ -73,6 +73,7 @@ recipe:
           unit: cup
           item: chocolate chips
           key: chocolate chips
+ai_assisted: true
 ---
 
 Zucchini bread is one of those recipes that sounds like a compromise and isn't. The grated zucchini disappears into the crumb and leaves behind moisture, which is exactly what an eggless loaf needs. A little vinegar with the baking soda does the lift. Brown sugar and cinnamon do the rest.

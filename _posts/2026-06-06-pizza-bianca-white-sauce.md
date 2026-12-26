@@ -3,7 +3,7 @@ layout: recipe
 title: "Pizza Bianca with Quick White Sauce"
 date: 2026-06-06
 categories: cooking
-tags: [recipes, pizza, baking, sauce]
+tags: [recipes, pizza, baking, sauce, ai]
 description: "White pizza with a quick crème fraîche-style sauce made from heavy cream and yogurt. No cooking required."
 recipe:
   groups:
@@ -38,6 +38,7 @@ recipe:
           item: extra-virgin olive oil
           key: extra-virgin olive oil
         - text: "Pinch of fine sea salt"
+ai_assisted: true
 ---
 
 A white pizza (pizza bianca) built on a quick crème fraîche-style sauce made from heavy cream and yogurt, no cooking required.

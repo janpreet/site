@@ -3,10 +3,11 @@ layout: post
 title:  "How My Home Network Got Here"
 date:   2024-08-14 20:15:29 -0500
 categories: tech
-tags: [home-lab, networking, self-hosted]
+tags: [home-lab, networking, self-hosted, ai]
 description: "My home network from 2021 to 2024: mesh, MoCA, Firewalla, VLANs, fiber behind CGNAT, and UniFi."
 comments: false
 permalink: /home-network
+ai_assisted: true
 ---
 
 I have been meaning to write this down for a while. This is how my home network went from one mesh kit in 2021 to what it is now.

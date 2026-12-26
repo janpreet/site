@@ -5,7 +5,7 @@ permalink: /sikhi/dhoop-recipe/
 show_title: true
 parent: Sikhi
 parent_url: /sikhi/
-tags: [sikh, maryada, dhoop, recipes]
+tags: [sikh, maryada, dhoop, recipes, ai]
 description: "The full puratan dhoop samagri as a scalable recipe: adjust the batch size from a small first attempt up to the full traditional quantity, and switch between metric and imperial units."
 recipe:
   servings: 4
@@ -138,6 +138,7 @@ recipe:
         - text: "ਲੋਹਬਾਨ loban (benzoin resin), small amount"
         - text: "ਕਚੂਰ ਊਦ kachur (zedoary) with oud, small amount"
         - text: "ਦਾਲਚੀਨੀ cinnamon, small amount"
+ai_assisted: true
 ---
 
 The full puratan samagri from **[Dhoop, Jot & Shastar Maryada at Home](/sikhi/dhoop/)**, laid out as a scalable recipe. The card below defaults to the full traditional batch; drop it to 1 quarter for a small first attempt, or switch to Imperial units. For the Gurbani grounding, the jot, and the rest of the everyday darbar, read the [full page](/sikhi/dhoop/), this one is just for measuring and mixing.

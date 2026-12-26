@@ -5,8 +5,9 @@ permalink: /sikhi/granths/
 show_title: true
 parent: Sikhi
 parent_url: /sikhi/
-tags: [sikh, granth, history]
+tags: [sikh, granth, history, ai]
 description: "Short notes on Dasam Granth, Sarabloh Granth, Suraj Prakash, Prem Sumarag, Sau Sakhi and the gupt banis of the dals, what they are and where to begin."
+ai_assisted: true
 ---
 
 Notes I keep as I learn my way around the puratan granths. One orientation first: **Sri Guru Granth Sahib Ji alone is the Guru.** The granths below are the literature of the Guru's darbar and the Panth, the Tenth Master's bani, history, rahit, and prophecy around the throne of Gurbani. The map, then short notes on each:

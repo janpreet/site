@@ -3,10 +3,11 @@ layout: post
 title:  "Kado: One YAML File for Ansible and Terraform"
 date:   2024-07-29 20:15:29 -0500
 categories: tech
-tags: [open-source, infrastructure, devops, golang]
+tags: [open-source, infrastructure, devops, golang, ai]
 description: "The story behind Kado, a Go tool for infrastructure management, built in late-night sessions after the toddler went to sleep."
 comments: false
 permalink: /kado-story
+ai_assisted: true
 ---
 
 For the past month my evenings have gone into [Kado](https://github.com/janpreet/kado){:target="_blank" rel="noopener"}. With a toddler at home, that means the hours after bedtime, often until midnight. This is the story of how it came about. A technical post on how I use it should follow.

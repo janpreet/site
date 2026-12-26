@@ -5,8 +5,9 @@ permalink: /sikhi/jantri-explained/
 show_title: true
 parent: Sikhi
 parent_url: /sikhi/
-tags: [sikh, calendar, astronomy]
+tags: [sikh, calendar, astronomy, ai]
 description: "An interactive walkthrough of the two computations behind every Nanakshahi Jantri date, the sankranti that starts a solar month, and the tithi that fixes a gurpurab."
+ai_assisted: true
 ---
 
 Every date in the Nanakshahi Jantri comes out of one of two machines. **Sangrands**, the first day of each solar month, come from the sun alone: the moment its *sidereal* longitude crosses a 30° boundary. **Gurpurabs and lunar observances** come from the sun and moon together: the angle between them, cut into 30 slices called tithis. This page runs both machines live, in your browser, using the same conventions as [the feed you can subscribe to](/nanakshahi), calibrated against the printed Jantri from Amritsar. ([How the feed was rebuilt.](/nanakshahi-rebuilt))

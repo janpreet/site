@@ -3,10 +3,11 @@ layout: post
 title:  "errSecInternalComponent: The Intermediate Certificate Your Mac Runner Cannot See"
 date:   2026-07-15 02:30:00 -0400
 categories: tech
-tags: [ci-cd, macos, code-signing, fastlane, github-actions, self-hosted]
+tags: [ci-cd, macos, code-signing, fastlane, github-actions, self-hosted, ai]
 description: "A codesign failure on a self-hosted Mac runner that looked random but came down to where the WWDR intermediate certificate lived, and how fast the build reached the signing step."
 comments: false
 permalink: /codesign-missing-intermediate
+ai_assisted: true
 ---
 
 If you run CI on your own Mac, sooner or later you will meet this:

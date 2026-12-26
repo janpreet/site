@@ -3,7 +3,7 @@ layout: recipe
 title: "Sourdough Neapolitan Pizza Dough"
 date: 2026-06-06
 categories: cooking
-tags: [recipes, pizza, sourdough, baking]
+tags: [recipes, pizza, sourdough, baking, ai]
 description: "Neapolitan-style pizza dough made entirely with sourdough starter, no commercial yeast. 24 to 72 hour cold ferment."
 recipe:
   servings: 4
@@ -27,6 +27,7 @@ recipe:
           unit: g
           item: salt
           key: salt
+ai_assisted: true
 ---
 
 {% include recipe-card.html %}

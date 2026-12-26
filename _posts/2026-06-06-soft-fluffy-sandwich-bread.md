@@ -3,7 +3,7 @@ layout: recipe
 title: "Soft Fluffy Sandwich Bread"
 date: 2026-06-06
 categories: cooking
-tags: [recipes, bread, baking]
+tags: [recipes, bread, baking, ai]
 description: "A soft, enriched sandwich loaf made with bread flour, milk, butter, and egg. Stays tender for days."
 recipe:
   servings: 1
@@ -39,6 +39,7 @@ recipe:
         - amount: 1
           unit: whole
           item: egg, room temperature
+ai_assisted: true
 ---
 
 {% include recipe-card.html %}

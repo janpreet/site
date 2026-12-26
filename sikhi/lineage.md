@@ -5,8 +5,9 @@ permalink: /sikhi/lineage/
 show_title: true
 parent: Sikhi
 parent_url: /sikhi/
-tags: [sikh, history, shaheed]
+tags: [sikh, history, shaheed, ai]
 description: "A family tree of the Guru Ghar from Guru Nanak Dev Ji to Guru Gobind Singh Ji, the passing of the jot, the parivaar around it, and the shaheed singhs and singhniyan of every era."
+ai_assisted: true
 ---
 
 > ਜੋਤਿ ਓਹਾ ਜੁਗਤਿ ਸਾਇ ਸਹਿ ਕਾਇਆ ਫੇਰਿ ਪਲਟੀਐ ॥

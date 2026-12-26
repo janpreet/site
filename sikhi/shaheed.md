@@ -5,8 +5,9 @@ permalink: /sikhi/shaheed/
 show_title: true
 parent: Sikhi
 parent_url: /sikhi/
-tags: [sikh, shaheed, history]
+tags: [sikh, shaheed, history, ai]
 description: "What shaheedi means in Sikhi, and a catalogue of the shaheed singhs and singhniyan, from the tatti tavi of 1606 to the ghallugharas."
+ai_assisted: true
 ---
 
 > ਜਿਨ੍ਹਾਂ ਸਿੰਘਾਂ ਸਿੰਘਣੀਆਂ ਨੇ ਧਰਮ ਹੇਤ ਸੀਸ ਦਿੱਤੇ, ਬੰਦ ਬੰਦ ਕਟਾਏ, ਖੋਪਰੀਆਂ ਲੁਹਾਈਆਂ, ਚਰਖੜੀਆਂ ਤੇ ਚੜ੍ਹੇ, ਆਰਿਆਂ ਨਾਲ ਚਿਰਾਏ ਗਏ... ਧਰਮ ਨਹੀਂ ਹਾਰਿਆ ॥ Ardas

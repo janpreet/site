@@ -3,10 +3,11 @@ layout: post
 title:  "Nanakshahi Calendar, Rebuilt from the Jantri"
 date:   2026-07-03 00:30:00 -0400
 categories: tech
-tags: [sikh, calendar, open-source, ics, astronomy]
+tags: [sikh, calendar, open-source, ics, astronomy, ai]
 description: "A ground-up rebuild of my Nanakshahi calendar: dates extracted from the printed Jantri, an astronomical engine for future years, and a mark on every estimated date."
 comments: false
 permalink: /nanakshahi-rebuilt
+ai_assisted: true
 ---
 
 Three years ago I [shared an ICS feed](/nanakshahi-calendar) so Gurpurabs would show up in our

@@ -3,7 +3,7 @@ layout: recipe
 title: "Neapolitan Pizza Dough (Home Oven)"
 date: 2026-06-06
 categories: cooking
-tags: [recipes, pizza, baking, bread]
+tags: [recipes, pizza, baking, bread, ai]
 description: "Cold-fermented Neapolitan-style pizza dough for a home oven with a pizza steel. Includes a whole wheat variant."
 recipe:
   servings: 4
@@ -29,6 +29,7 @@ recipe:
           item: active dry yeast
           note: "(or 2g instant yeast)"
           key: active dry yeast
+ai_assisted: true
 ---
 
 {% include recipe-card.html %}

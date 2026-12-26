@@ -3,7 +3,7 @@ layout: recipe
 title: "Eggless Fresh Pasta"
 date: 2026-07-14
 categories: cooking
-tags: [recipes, pasta, eggless, vegetarian]
+tags: [recipes, pasta, eggless, vegetarian, ai]
 description: "A simple eggless dough for a pasta machine, plus a restaurant-style Alfredo to toss it in."
 recipe:
   servings: 4
@@ -51,6 +51,7 @@ recipe:
         - text: "Salt, if needed"
         - text: "Black pepper"
         - text: "Nutmeg, a pinch (optional)"
+ai_assisted: true
 ---
 
 Fresh pasta doesn't need eggs to work. The dough is a little different from a classic egg dough, but it rolls beautifully through a pasta machine and cooks up just as tender.

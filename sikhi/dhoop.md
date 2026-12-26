@@ -5,8 +5,9 @@ permalink: /sikhi/dhoop/
 show_title: true
 parent: Sikhi
 parent_url: /sikhi/
-tags: [sikh, maryada, dhoop]
+tags: [sikh, maryada, dhoop, ai]
 description: "A home-practice guide to puratan Khalsa maryada, preparing dhoop from a traditional samagri, keeping the jot, and doing daily shastar prakash and seva of Maharaj's saroop."
+ai_assisted: true
 ---
 
 ਧੂਪ (dhoop) is natural incense, a kneaded blend of woods, resins, roots and fragrances burned on live coals, older and richer than the bamboo-core agarbatti most of us grew up seeing. In the Guru's darbar it is not an offering made *to* anything; it is ਸਤਿਕਾਰ, the protocol of a royal court. The same instinct that gives Sri Guru Granth Sahib Ji a chandoa, a chaur and a palki also perfumes the darbar: the Guru is Patshah, and the court is kept like one.

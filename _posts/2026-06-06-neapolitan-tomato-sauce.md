@@ -3,7 +3,7 @@ layout: recipe
 title: "No-Cook Neapolitan Tomato Sauce"
 date: 2026-06-06
 categories: cooking
-tags: [recipes, pizza, sauce]
+tags: [recipes, pizza, sauce, ai]
 description: "Authentic no-cook Neapolitan pizza sauce, whole peeled tomatoes crushed by hand, salt, olive oil, basil. Nothing else."
 recipe:
   servings: 4
@@ -26,6 +26,7 @@ recipe:
           amount_max: 3
           unit: leaf
           item: "fresh basil leaves, torn (optional)"
+ai_assisted: true
 ---
 
 The authentic Neapolitan method: crush whole peeled tomatoes by hand, season, done. No cooking, no blending, no garlic, no oregano.

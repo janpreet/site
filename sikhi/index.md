@@ -4,6 +4,8 @@ title: Sikhi
 permalink: /sikhi/
 show_title: true
 description: "Sikhi resources, puratan maryada, the Nanakshahi calendar, and things worth preserving and sharing."
+tags: [ai]
+ai_assisted: true
 ---
 
 ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ, ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਿਹ ॥

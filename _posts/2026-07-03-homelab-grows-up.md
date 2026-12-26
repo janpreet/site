@@ -3,10 +3,11 @@ layout: post
 title:  "The Homelab Grows Up: Proxmox, k3s, and Real GitOps"
 date:   2026-07-03 00:45:00 -0400
 categories: tech
-tags: [home-lab, kubernetes, proxmox, gitops, self-hosted]
+tags: [home-lab, kubernetes, proxmox, gitops, self-hosted, ai]
 description: "Moving my homelab from Docker containers running on the hypervisor to a k3s cluster with Gitea, ArgoCD, sealed secrets, and automated dependency updates, and every gotcha along the way."
 comments: false
 permalink: /homelab-grows-up
+ai_assisted: true
 ---
 
 Two years ago I wrote about [my home network](/home-network), VLANs, MoCA, Firewalla, the

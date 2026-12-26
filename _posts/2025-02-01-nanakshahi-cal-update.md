@@ -3,10 +3,11 @@ layout: post
 title:  "Nanakshahi Calendar Update"
 date:   2025-02-01 08:15:29 -0500
 categories: tech
-tags: [sikh, calendar, open-source, ics]
+tags: [sikh, calendar, open-source, ics, ai]
 description: "Nanakshahi calendar ICS update, daily Nanakshahi dates now show in your calendar app alongside Gurpurabs, no extra app needed."
 comments: false
 permalink: /nanakshahi-calendar-update
+ai_assisted: true
 ---
 
 I've made some updates to the [Nanakshahi calendar ICS](https://janpreet.com/nanakshahi-calendar). In addition to tracking Gurpurabs, you can now also see the daily Nanakshahi date in your calendar app, without any extra apps.

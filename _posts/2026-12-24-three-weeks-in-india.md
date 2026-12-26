@@ -3,10 +3,11 @@ layout: post
 title: "Three Weeks in India"
 date:   2026-12-24 09:48:36 -0500
 categories: travel
-tags: [india, travel, delhi, amritsar, sikh]
+tags: [india, travel, delhi, amritsar, sikh, ai]
 description: "What we did on our December 2026 trip: gurdwaras in three cities, model trains, old forts, a stepwell, and a very early flight to Patna."
 comments: false
 permalink: /india-trip-2026
+ai_assisted: true
 ---
 
 We landed in Delhi on 30 November and flew home on the night of 21 December. Delhi was our base, with a day in Patna and two nights in Amritsar in between. We travelled with a toddler, so most days had one big thing in them, and a park or a snack after it.

@@ -3,7 +3,7 @@ layout: recipe
 title: "Sourdough Boule"
 date: 2026-06-06
 categories: cooking
-tags: [recipes, sourdough, bread, baking]
+tags: [recipes, sourdough, bread, baking, ai]
 description: "Open-crumb sourdough boule baked in a Dutch oven. Bulk ferment, overnight cold proof, and a scored crust."
 recipe:
   servings: 1
@@ -30,6 +30,7 @@ recipe:
           unit: g
           item: white bread flour
           key: bread flour
+ai_assisted: true
 ---
 
 ![Baked sourdough boule with a scored crust](/assets/2026-06-06-sourdough-boule/crust.jpg)

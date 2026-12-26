@@ -3,10 +3,11 @@ layout: post
 title:  "Moving Unreleased Apps to a Different Apple Developer Account"
 date:   2026-07-26 07:39:21 -0400
 categories: tech
-tags: [ci-cd, macos, code-signing, fastlane, github-actions, app-store-connect]
+tags: [ci-cd, macos, code-signing, fastlane, github-actions, app-store-connect, ai]
 description: "Two TestFlight-only apps needed to live in a different Apple developer account. Deleting and recreating them is cheap, but the tooling around signing, store metadata and CI has opinions about it."
 comments: false
 permalink: /moving-apps-between-apple-accounts
+ai_assisted: true
 ---
 
 I had two apps sitting in TestFlight under one Apple developer account that needed to belong to a

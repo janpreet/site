@@ -3,7 +3,7 @@ layout: recipe
 title: "Sourdough Discard Aloo Naan"
 date: 2026-07-15 20:55:00 -0400
 categories: cooking
-tags: [recipes, sourdough, bread, naan, stuffed, vegetarian]
+tags: [recipes, sourdough, bread, naan, stuffed, vegetarian, ai]
 description: "Stuffed potato naan made with sourdough discard instead of throwing it away. Enriched dough, a dry choor choor aloo filling, baked hot."
 recipe:
   servings: 8
@@ -84,6 +84,7 @@ recipe:
         - amount: 1
           unit: tbsp
           item: kasuri methi, crushed (optional, but adds a lot of flavor)
+ai_assisted: true
 ---
 
 This week's starter feeding left me with discard, and instead of tossing it, it went into naan. This is an enriched, yeasted dough, so the discard isn't doing any leavening here, it's there for flavor and a bit of tang. The instant yeast and baking powder do the actual lifting.

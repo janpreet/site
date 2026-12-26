@@ -5,8 +5,9 @@ permalink: /sikhi/kaur/
 show_title: true
 parent: Sikhi
 parent_url: /sikhi/
-tags: [sikh, kaur, history]
+tags: [sikh, kaur, history, ai]
 description: "A catalogue of the women of Sikh itihas, from Bebe Nanaki to Rani Jind Kaur, their roles, sacrifices, and the armies they led."
+ai_assisted: true
 ---
 
 > ਸੋ ਕਿਉ ਮੰਦਾ ਆਖੀਐ ਜਿਤੁ ਜੰਮਹਿ ਰਾਜਾਨ ॥
