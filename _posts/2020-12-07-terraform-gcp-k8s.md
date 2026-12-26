@@ -10,7 +10,7 @@ permalink: /terraform-gcp-k8s
 
 In this post we are going to bootstrap a disposable `Kubernetes cluster` in `Google Cloud Platform` using `Terraform`. Once we have the cluster ready, we will use a `Docker` based ephemeral `Jenkins Configuration as Code` node to setup a pipeline to deploy `Helm packages` into our cluster. We'll call it the `K8s Playground`.
 
-This write-up assumes you have a basic idea about these tools. This is what we-re building-
+This write-up assumes you have a basic idea about these tools. This is what we're building-
 ![K8s-Playground](/assets/2020-12-07-terraform-gcp-k8s/K8s-Playground.png)
 
 Things you'll learn-
@@ -217,7 +217,7 @@ export TF_VAR_dockerhub_admin_password=""
 export TF_VAR_dockerhub_admin_user=""
 ```
 We would be creating a single VM to host our Master Jenkins in a container. For that we would be using a Container Optimized image for the VM `cos-cloud/cos-stable-69-10895-71-0`. You'll find these details in vars.* files. It is important to note that you may choose to create your own image using a tool like [Packer](https://www.packer.io/){:target="_blank" rel="noopener"}.
-To make our Jenkins setup truly ephemeral we require it to behave exactly the same every time it it re-created. For that Terraform would be rendering this template as Jenkins.yml and feeding it to the VM
+To make our Jenkins setup truly ephemeral we require it to behave exactly the same every time it is re-created. For that Terraform would be rendering this template as Jenkins.yml and feeding it to the VM
 ```yaml
 # jenkins.yml.tpl
 jenkins:

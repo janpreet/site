@@ -20,7 +20,7 @@ The updated calendar shows:
 
 ![Cal Example](/assets/2025-02-01-nanakshahi-cal-update/cal.png)
 
-The best part and my main motivation behind this update was to integrate it with iOS widgets, so you can use your phone's native app/ widget to include Nanakshahi calendar in yuor lives. No more opening separate apps or waiting for reminders from family memebers :).
+The best part and my main motivation behind this update was to integrate it with iOS widgets, so you can use your phone's native app/ widget to include Nanakshahi calendar in your lives. No more opening separate apps or waiting for reminders from family members :).
 
 If you were already subscribing to the calendar then you should have already received the updated ICS and you can check your calendar, if not here is how you can get started-
 

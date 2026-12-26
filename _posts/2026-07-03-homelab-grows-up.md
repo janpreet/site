@@ -9,7 +9,7 @@ comments: false
 permalink: /homelab-grows-up
 ---
 
-Two years ago I wrote about [my home network journey](/home-network), VLANs, MoCA, Firewalla, the
+Two years ago I wrote about [my home network](/home-network), VLANs, MoCA, Firewalla, the
 physical foundations. This post is about what runs *on* that network, because this summer the
 software side finally grew up: from Docker containers running directly on the hypervisor to a
 Kubernetes cluster where every change flows through git.
@@ -20,8 +20,8 @@ My homelab ran as a pile of Docker containers... on the Proxmox host itself. If 
 know: the hypervisor is supposed to be a boring, stable layer that does nothing but host guests.
 Mine was also running a dozen app containers, a monitoring stack, and a cron job that
 auto-restarted anything unhealthy. No isolation between the apps and the thing that owns every VM.
-It worked, which is the most dangerous state for an anti-pattern, until an OS upgrade or one bad
-container takes the whole box, and everything on it, down with it.
+It worked, but one OS upgrade or one bad container could take down the box and
+everything on it.
 
 ## The new shape
 
@@ -36,13 +36,13 @@ Two deliberate exceptions taught me the most:
 
 - **SQLite apps and NFS don't mix.** Most self-hosted apps keep their state in SQLite, and SQLite
   over NFS is a recipe for locking pain. Those PVCs use k3s's `local-path` storage on the node
-  instead, with the NAS reserved for bulk data and things that genuinely need shared access.
+  instead, with the NAS reserved for bulk data and things that need shared access.
 - **One app needs the iGPU** for hardware transcoding. Passing a GPU through to k8s wasn't worth
   the ceremony for a single app, so it lives in a **privileged LXC container** on Proxmox with
   `/dev/dri` mapped in, running plain Docker. A nested-Docker-in-LXC AppArmor quirk (a `sysctl`
-  it's not allowed to set) is neatly sidestepped with host networking. Right tool, right place, 
-  not everything has to be Kubernetes.
-- **Home Assistant** stays in its own appliance VM, untouched. Some things are perfect as they are.
+  it's not allowed to set) is neatly sidestepped with host networking. Not
+  everything has to be Kubernetes.
+- **Home Assistant** stays in its own appliance VM, untouched.
 
 Monitoring moved into the cluster too: kube-prometheus-stack and Loki via Helm, ~28 dashboards
 auto-provisioned, Alertmanager pushing straight to a Discord channel. The old hand-rolled
@@ -67,9 +67,9 @@ internet, and no browser warnings inside the house. Three things bit me on the w
 3. **Traefik v3 changed `HostRegexp` syntax**, v2-style `{name:pattern}` captures are gone,
    it's plain Go regex now. Every migration guide I found still showed the old form.
 
-## The part I'm actually proud of: GitOps that isn't aspirational
+## GitOps
 
-The real upgrade isn't the cluster, it's that **nothing changes on it by hand anymore**:
+This is the part I like most. **Nothing on the cluster gets changed by hand anymore**:
 
 - **Gitea**, self-hosted in the cluster (private repos, NFS-backed so history survives a full
   cluster rebuild), holds two repos: one for infra documentation, one with every live Kubernetes
@@ -80,8 +80,7 @@ The real upgrade isn't the cluster, it's that **nothing changes on it by hand an
   puts it back. Git is the only durable way to change anything now.
 - **The approval gate is the pull request**, not a sync button. **Renovate** runs nightly inside
   the cluster, scanning the manifests repo and opening PRs for Helm chart updates against my own
-  Gitea, reviewing a diff over coffee, merging, and watching the cluster converge a few seconds
-  later genuinely never gets old.
+  Gitea. I read the diff over coffee and merge, and the cluster catches up a few seconds later.
 - **Secrets live in git too, sealed.** Bitnami's sealed-secrets encrypts them so only the
   in-cluster controller can decrypt; the repo alone can rebuild the whole cluster, and nothing
   sensitive is readable in it. This replaced a brittle setup where two values existed only as CLI
@@ -90,7 +89,7 @@ The real upgrade isn't the cluster, it's that **nothing changes on it by hand an
   a rule alerts to Discord on new CRITICAL CVEs. Its first run found 163 of them across nine
   images, including in the freshly-deployed ArgoCD and Renovate themselves. Humbling.
 
-## Gotchas worth stealing
+## More gotchas
 
 A few more that cost me an evening each, in case they save you one:
 
@@ -110,9 +109,8 @@ A few more that cost me an evening each, in case they save you one:
 
 Pinning the remaining `:latest` image tags so Renovate can track them, migrating the last few
 pre-GitOps secrets to sealed-secrets, and tightening the handful of services still exposed as
-LoadBalancers instead of going through the ingress. The list never ends, that's rather the point
-of a homelab.
+LoadBalancers instead of going through the ingress. The list never ends.
 
 Most of this migration was done in long pair-programming sessions with an AI assistant driving
-`kubectl` while I made the calls, a workflow that deserves its own post someday. The short
-version: it turns "I'll modernize the homelab eventually" into a weekend.
+`kubectl` while I made the calls, which
+probably needs its own post. It turned something I had been putting off into a weekend.

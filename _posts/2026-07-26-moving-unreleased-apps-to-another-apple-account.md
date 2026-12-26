@@ -15,8 +15,8 @@ installs, and nobody outside the family had ever downloaded them.
 
 Apple has an official app transfer flow, but it refuses apps that have never been released. That
 sounds like bad news and is actually good news: an unreleased app is nearly free to delete and
-recreate. The store record is a shell. The interesting part is not the store, it is everything
-downstream that quietly assumed the old identity.
+recreate. The store record is a shell. Most of the work is
+downstream, in everything that assumed the old identity.
 
 ## TL;DR
 

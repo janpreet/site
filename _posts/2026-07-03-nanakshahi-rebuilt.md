@@ -4,7 +4,7 @@ title:  "Nanakshahi Calendar, Rebuilt from the Jantri"
 date:   2026-07-03 00:30:00 -0400
 categories: tech
 tags: [sikh, calendar, open-source, ics, astronomy]
-description: "A ground-up rebuild of my Nanakshahi calendar: dates extracted from the printed Jantri, an astronomical engine for future years, and honest labels on every date."
+description: "A ground-up rebuild of my Nanakshahi calendar: dates extracted from the printed Jantri, an astronomical engine for future years, and a mark on every estimated date."
 comments: false
 permalink: /nanakshahi-rebuilt
 ---
@@ -31,8 +31,7 @@ Nanakshahi labels. Concretely:
   Dev Ji is Katak purnmashi, 5 Nov 2025, then 24 Nov 2026. Shaheedi Guru Arjan Dev Ji is Jeth
   sudi 4. None of these sit still in either the Nanakshahi *or* the Gregorian calendar.
 
-So any feed built on fixed dates, mine included, drifts wrong within a year or two. For a
-calendar people actually plan around, that's not a bug to patch; it's the wrong foundation.
+So any feed built on fixed dates, mine included, drifts wrong within a year or two. Patching was never going to fix that.
 
 ### What the rebuild does
 
@@ -50,7 +49,7 @@ Dussehra. Calibrated against every single extracted data point, it reproduces **
 and 132/132 tithi dates** across the three pinned years. That means the feed already contains NS
 559, 560 and beyond, no waiting for anyone to type next year in.
 
-**3. Honesty about which is which.** Dates confirmed by a published Jantri appear normally; dates
+**3. Estimated dates are marked.** Dates confirmed by a published Jantri appear normally; dates
 computed for years with no Jantri yet are prefixed with **≈** and say so in their description.
 When the new Jantri comes out each spring, pinning it takes about fifteen minutes, and that
 year's ≈ marks disappear. A few observances that the Jantri itself moves around unpredictably are
@@ -81,10 +80,8 @@ never guessed at all, they only appear once printed.
 Subscribed Calendar → paste the same URL.
 
 My earlier posts credited the [nanakshahi-js](https://github.com/Sarabveer/nanakshahi-js)
-library, which faithfully implements the original 2003 calendar, it served this project well,
-and the parting is purely because the printed Jantri went a different way. This rebuild follows
-the Jantri, wherever it goes: when the math can predict it, it does; when only Amritsar can say,
-the feed says so too.
+library, which implements the original 2003 calendar and served this project well. I moved off it only
+because the printed Jantri went a different way, and this feed follows the Jantri.
 
 ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ, ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਿਹ। Feedback and corrections welcome, especially if you
 have older printed Jantris lying around; every extra year makes the engine's calibration stronger.

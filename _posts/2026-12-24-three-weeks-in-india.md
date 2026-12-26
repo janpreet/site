@@ -2,6 +2,7 @@
 layout: post
 title: "Three Weeks in India"
 date:   2026-12-24 09:48:36 -0500
+categories: travel
 tags: [india, travel, delhi, amritsar, sikh]
 description: "What we did on our December 2026 trip: gurdwaras in three cities, model trains, old forts, a stepwell, and a very early flight to Patna."
 comments: false
@@ -14,7 +15,7 @@ The gurdwaras have [their own post, with a map](/gurdwara-yatra-2026). This one 
 
 ### Trains, then planets
 
-One morning went to the National Rail Museum: shelves of model engines, a wall of builders' plates from around the world, and a ride on the joy train. From there we went to the planetarium for the Hindi show.
+One morning we went to the National Rail Museum: shelves of model engines, a wall of builders' plates from around the world, and a ride on the joy train. From there we went to the planetarium for the Hindi show.
 
 ![Three model steam engines on lit glass shelves at the National Rail Museum](/assets/2026-12-24-india-trip/rail-museum.jpg){:width="420"}
 
@@ -54,3 +55,7 @@ Most of the sightseeing was in the last week.
 One afternoon we went to Noida to meet friends, and passed a gorilla on the way back. The rest was metro rides, autos, park swings, time with family, and a lot of food.
 
 ![Someone in a gorilla suit, mouth wide open, standing by the road next to a helmeted motorcyclist](/assets/2026-12-24-india-trip/noida-gorilla.jpg){:width="420"}
+
+### Every nukkar
+
+Every turn and every nukkar brings back a flood of memories, and I don't know what to do with them when I have come as a visitor myself. That same pull will turn me around one day, and I will visit again.

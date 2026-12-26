@@ -35,7 +35,7 @@ Rating: Our rating of the movie
 Watched on: The date we watched the movie
 ```
 
-Next, I wrote a Google Apps Script that would use OMDBAPI to fetch information about the movie we wanted to add to the sheet. The script is triggerred on addition of a valid movie name in the first column of the sheet. Once the script retrieved the information, it would automatically populate the corresponding columns in the sheet. I have also added a stats page for some data-analysis. [You can find the source-code on my Github](https://github.com/janpreet/media-sheet).
+Next, I wrote a Google Apps Script that would use OMDBAPI to fetch information about the movie we wanted to add to the sheet. The script is triggered on addition of a valid movie name in the first column of the sheet. Once the script retrieved the information, it would automatically populate the corresponding columns in the sheet. I have also added a stats page for some data-analysis. [You can find the source-code on my Github](https://github.com/janpreet/media-sheet).
 
 Overall, this media sheet has been incredibly helpful in keeping track of all the movies we have watched as a family. We can now easily see which movies we have watched, and other related information. It has also made it easier to pick out movies to watch again or recommend to friends and family.
 

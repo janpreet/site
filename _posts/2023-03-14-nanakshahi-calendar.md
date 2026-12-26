@@ -30,6 +30,6 @@ Here's how you can subscribe to this calendar using the ICS URL:
 5. Customize the settings for the calendar subscription, such as the name and color.
 6. Click OK.
 
-I hope this script helps you keep track of all Gurpurabs and importand Sikh holidays. Please let me know if you have any feedback or suggestions for improvement.
+I hope this script helps you keep track of all Gurpurabs and important Sikh holidays. Please let me know if you have any feedback or suggestions for improvement.
 
 I would like to acknowledge the [nanakshahi-js](https://github.com/Sarabveer/nanakshahi-js) library, without which this would not have been possible. I also apologize for not posting any blog posts in the last two years. I would try to be more active in the future!
