@@ -64,7 +64,7 @@ Notice what this means: **a gurpurab keeps its tithi, not its Gregorian date, an
 
 Two festival dates use time-window rules instead of sunrise: **Bandi Chhor Divas** takes the evening (*pradosh*) the massia tithi covers, and the Jantri's **Dussehra** uses an afternoon (*aparahna*) window. And a handful of observances are moved by the Jantri's compilers for practical reasons no formula predicts, the feed never guesses those; they appear only once printed.
 
-## Accuracy, honestly
+## Accuracy
 
 The math on this page is a compact in-browser ephemeris (Meeus-style series, good to about an arcminute), running the same calibrated conventions as the real engine: Lahiri-type ayanamsa (23.8532° at J2000 + 50.28796″/yr), Amritsar sunrise, sunrise-to-sunrise sangrands, udaya tithis. Checked against the pinned printed-Jantri data, the full engine reproduces all 36 sangrands and all 25 massia/purnmashi across its three bundled pinned years (NS 549, 557, 558); this page's own badges above check the 24 sangrands and 6 tithi gurpurabs pinned for NS 557–558. Dates carrying a <span class="jx-badge jx-ok">✓ printed Jantri</span> badge match the published Jantri; anything else is marked <span class="jx-badge jx-est">≈ computed</span>, same honesty policy as the feed. For anything you plan around, trust [the feed](/nanakshahi), which uses a full ephemeris and pinned data, or better, the Jantri itself. The full engine is open source: [nanakshahi-jantri](https://github.com/janpreet/nanakshahi-jantri).
 

@@ -172,7 +172,7 @@ Reading the original list: everything from ਜਾਵਿਤ੍ਰੀ to ਵੱਡ
 
 † **Kasturi and musk amber:** the puratan recipe called for true deer musk, banned under CITES and India's Wildlife Protection Act since the musk deer is endangered, and natural ambergris, likewise restricted in many countries. What's listed above is the sevadar substitute in common use today, kasturi bhindi (muskroot seeds) and a plant-based musk amber accord, which fill the same role in the samagri without any loss of maryada. The seva lives in the sucham and the bhavna, not in a rare ingredient.
 
-‡ **Real pearl:** included in the puratan recipe as a rare, auspicious addition, not because of any legal restriction. It's genuinely optional, don't let a missing item stop you, a dhoop of sandalwood, loban, khas and ghee made with sucham is complete seva.
+‡ **Real pearl:** included in the puratan recipe as a rare, auspicious addition, not because of any legal restriction. It's optional, don't let a missing item stop you, a dhoop of sandalwood, loban, khas and ghee made with sucham is complete seva.
 
 ## Making and burning dhoop
 
