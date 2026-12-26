@@ -15,6 +15,8 @@ layout: default
       <p class="eyebrow">Tech</p>
     {%- elsif page.categories contains 'cooking' -%}
       <p class="eyebrow">Cooking</p>
+    {%- elsif page.categories contains 'travel' -%}
+      <p class="eyebrow">Travel</p>
     {%- endif -%}
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
     <div class="post-meta-row">

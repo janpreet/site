@@ -22,6 +22,8 @@ layout: default
         {%- assign cat = 'tech' -%}
       {%- elsif post.categories contains 'cooking' -%}
         {%- assign cat = 'cooking' -%}
+      {%- elsif post.categories contains 'travel' -%}
+        {%- assign cat = 'travel' -%}
       {%- else -%}
         {%- assign cat = 'other' -%}
       {%- endif -%}
