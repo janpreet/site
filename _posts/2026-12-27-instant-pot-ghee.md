@@ -14,13 +14,13 @@ I have made ghee in the Instant Pot a few times, and each time it grew mold afte
 
 This time I watched the water.
 
-![White foam covering melted butter in the Instant Pot](/assets/2026-12-27-instant-pot-ghee/foam.jpg){:width="480" height="360"}
+![White foam covering melted butter in the Instant Pot](/assets/2026-12-27-instant-pot-ghee/butter-foaming.jpg){:width="480" height="360"}
 
 ### What I used
 
 One 2 lb (907 g) roll of salted butter. Unsalted is the usual choice, but salted works. The salt doesn't dissolve in the fat, so it stays behind with the milk solids.
 
-![A 2 lb roll of salted Amish Country Roll Butter in its wrapper](/assets/2026-12-27-instant-pot-ghee/butter.jpg){:width="480" height="360"}
+![A 2 lb roll of salted Amish Country Roll Butter in its wrapper](/assets/2026-12-27-instant-pot-ghee/butter-roll.jpg){:width="480" height="360"}
 
 ### Method
 
@@ -30,13 +30,13 @@ One 2 lb (907 g) roll of salted butter. Unsalted is the usual choice, but salted
 4. Stop when the crackling has almost gone quiet, the ghee is clear enough to see the bottom of the pot, and the solids have turned light brown.
 5. Lift the pot out of the base right away, because the base stays hot. Let it sit for 10 to 15 minutes, then strain it through dry muslin.
 
-![Golden ghee with clumps of white milk solids floating on top](/assets/2026-12-27-instant-pot-ghee/golden.jpg){:width="480" height="360"}
+![Golden ghee with clumps of white milk solids floating on top](/assets/2026-12-27-instant-pot-ghee/golden-ghee.jpg){:width="480" height="360"}
 
 Go by the sound and the colour, not the timer. If Sauté switches itself off before the ghee is done, turn it back on.
 
 My solids were still cream coloured when I strained it. Browner solids give a nuttier ghee.
 
-![The pot of clear ghee next to a folded muslin cloth, before straining](/assets/2026-12-27-instant-pot-ghee/straining.jpg){:width="480" height="360"}
+![The pot of clear ghee next to a folded muslin cloth, before straining](/assets/2026-12-27-instant-pot-ghee/before-straining.jpg){:width="480" height="360"}
 
 ### Keeping the mold away
 
@@ -47,6 +47,6 @@ My solids were still cream coloured when I strained it. Browner solids give a nu
 - If you aren't sure all the water is out, keep it in the fridge.
 - If it does grow mold, throw out the whole jar. Don't scoop off the top.
 
-![Strained ghee in a glass jar, seen from above](/assets/2026-12-27-instant-pot-ghee/jar.jpg){:width="480" height="360"}
+![Strained ghee in a glass jar, seen from above](/assets/2026-12-27-instant-pot-ghee/ghee-jar.jpg){:width="480" height="360"}
 
 I'll know in a few weeks whether this one lasts.
