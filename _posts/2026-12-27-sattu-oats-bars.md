@@ -1,7 +1,7 @@
 ---
 layout: recipe
-title: "Eggless Sattu and Oats Bars"
-date: 2026-12-27 08:35:39 -0500
+title: "Banana Oat Bars with Sattu and Soya"
+date: 2026-12-27 10:04:45 -0500
 categories: cooking
 tags: [recipes, baking, eggless, vegetarian, ai]
 description: "One-bowl bars with sattu, oat flour, a little soya flour, one banana and white chips. No eggs."
@@ -52,6 +52,8 @@ recipe:
           key: chocolate chips
 ai_assisted: true
 ---
+
+Sattu and soya give these more protein than plain flour would, roughly 2.5 to 3 g a bar.
 
 I had a bag of sattu and a bag of soya flour and wanted to bake something with both. These bars are what came of it. One bowl, one pan.
 
