@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Ghee in the Instant Pot"
-date: 2026-12-27 08:26:53 -0500
+date: 2026-12-27 10:03:34 -0500
 categories: cooking
 tags: [recipes, ghee, instant-pot, vegetarian, ai]
 description: "Ghee from a 2 lb roll of salted butter in the Instant Pot, and how to keep water out of it so it doesn't grow mold."
@@ -23,6 +23,8 @@ One 2 lb (907 g) roll of salted butter. Unsalted is the usual choice, but salted
 ![A 2 lb roll of salted Amish Country Roll Butter in its wrapper](/assets/2026-12-27-instant-pot-ghee/butter-roll.jpg){:width="480" height="360"}
 
 ### Method
+
+![The butter roll cut into thick slices on its paper wrapper, with a knife beside it](/assets/2026-12-27-instant-pot-ghee/sliced-butter.jpg){:width="480" height="360"}
 
 1. Start with a completely dry pot. Cut up the butter, put it in, and set Sauté to Low. Leave the lid off the whole time.
 2. Once it has melted, it should start to crackle. That sound is the water boiling off. Mine was still mostly foam after half an hour on Low, so I switched to High. If you do that, stay next to it, and go back to Low once it crackles.
